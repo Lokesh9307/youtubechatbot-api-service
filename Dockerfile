@@ -1,13 +1,13 @@
-# Use a Python base image that includes common build tools
-FROM python:3.9-slim-buster
+# Use a Python base image based on Debian Bullseye (a more recent stable release)
+FROM python:3.9-slim-bullseye
 
 # Set environment variables for non-interactive apt-get
 ENV DEBIAN_FRONTEND=noninteractive
 
 # Install ffmpeg and other necessary system dependencies
 # ffmpeg is crucial for yt-dlp and pydub to handle audio
-# git is needed for some pip packages if they pull from git directly (though not strictly for these)
-# build-essential is often useful for compiling certain Python packages with C extensions
+# git is useful for some pip packages
+# build-essential is often needed for compiling certain Python packages with C extensions
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
     ffmpeg \
