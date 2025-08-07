@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+google-cloud-storage
+google-cloud-speech
+yt-dlp
+pydub
+langchain-community
+langchain-groq
+transformers
+torch
+faiss-cpu
